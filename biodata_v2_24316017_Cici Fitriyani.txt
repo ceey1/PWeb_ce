@@ -1,0 +1,47 @@
+﻿Portfolio Mahasiswa
+Fakultas Teknik dan Ilmu Komputer (FTIK)
+A. Data Diri
+________________
+
+
+NPM: 24316017
+Nama: Cici Fitriyani
+Fakultas: FTIK
+Prodi: Teknik Komputer
+Kelas: TK24AB
+Tempat, Tanggal Lahir: Bandar Lampung, 19 November 2006
+Jenis Kelamin: Perempuan
+No HP / WA: 0896-3625-7349
+Sosial Media:
+Instagram YouTube TikTok
+B. Riwayat Pendidikan
+________________
+* Sekolah Dasar: SD Negeri 1 Gunung Terang di Bandar Lampung
+* Sekolah Menengah Pertama: SMP Negeri 13 di Bandar Lampung
+* Sekolah Menengah Kejuruan: SMKN 8 Bandar Lampung
+* Perguruan Tinggi: Mahasiswa Teknik Komputer, FTIK (Sekarang)
+C. Hobby
+________________
+* Eksperimen dengan hardware misalnya membuat proyek kecil menggunakan Arduino atau sensor.
+* Main game sambil belajar teknologi memahami performa komputer dan grafis.
+* Merakit komputer belajar memasang komponen seperti RAM, processor, dan motherboard.
+* Mendesain poster atau logo menggunakan software desain.
+D. Keahlian
+________________
+Sebagai mahasiswa Teknik Komputer, berikut adalah beberapa keahlian teknis yang saya kuasai dan sedang saya kembangkan:
+* Desain grafis seperti membuat poster, banner, dan logo.: Pemahaman routing, switching, dan simulasi dengan Cisco Packet Tracer.
+* Hardware & Troubleshooting: Analisis masalah perangkat keras dan instalasi sistem operasi (Windows & Linux).
+* Menggambar digital / ilustrasi.: Editing foto dan video.
+* Layout desain untuk majalah, brosur, atau konten visual.: Membuat konten kreatif untuk media sosial.
+E. Proyek
+________________
+1. Website Portfolio Pribadi:
+Proyek pembuatan website statis menggunakan murni HTML dan CSS inline untuk menampilkan profil diri dan riwayat pendidikan.
+2. Membuat Jam Digital:
+Membuat jam digital sederhana menggunakan perangkat elektronik atau program komputer.
+3. Video Promosi Sekolah:
+Membuat video promosi singkat yang menampilkan kegiatan sekolah, fasilitas, dan prestasi siswa agar terlihat menarik untuk ditonton.
+________________
+
+
+© Copyright 2026 RDG. All rights reserved.
